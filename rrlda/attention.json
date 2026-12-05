@@ -1,0 +1,23 @@
+{
+  "token_dim": 768,
+  "heads": 12,
+  "encoder_layers": 2,
+  "ffn_dim": 3072,
+  "dropout": 0.1,
+  "predictor_widths": [
+    4608,
+    2048,
+    1024,
+    256,
+    1
+  ],
+  "batch": 128,
+  "stage1_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "node_batch": 128,
+  "early_stopping_enabled": false,
+  "early_stopping_patience": 3,
+  "early_stopping_auroc_delta": 0.0001,
+  "validation_interval": 50
+}

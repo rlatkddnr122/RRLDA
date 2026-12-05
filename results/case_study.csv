@@ -1,0 +1,11 @@
+rank,breast_cancer,breast_evidence,prostate_cancer,prostate_evidence
+1,MEG8,Functional [20],SLCO4A1-AS1,None identified
+2,DNM3OS,Expression [27],MIR210HG,Functional [29]
+3,SNHG18,Expression [23],SNHG18,Functional [30]
+4,MIR210HG,Functional [21],MAFA-AS1,None identified
+5,PRKCQ-AS1,Functional [22],SNHG9,Functional [31]
+6,TARID,Unresolved,MEG8,Expression [32]
+7,MAFA-AS1,Expression [27],LBX2-AS1,None identified
+8,FAM30A,Expression [24],EGFR-AS1,None identified
+9,LINC00370,Expression [25],FGD5-AS1,Expression [33]
+10,OLMALINC,Expression [26],PRKCQ-AS1,DNA methylation [34]
