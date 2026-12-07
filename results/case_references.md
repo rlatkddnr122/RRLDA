@@ -10,9 +10,9 @@ Citation numbers follow Table 3 of manuscript v8 (breast and prostate cancer cas
 
 [25] Bitar, M.; Rivera, I.S.; Almeida, I.; Shi, W.; Ferguson, K.; Beesley, J.; Lakhani, S.R.; Edwards, S.L.; French, J.D. Redefining normal breast cell populations using long noncoding RNAs. Nucleic Acids Res. 2023, 51, 6389–6410. https://doi.org/10.1093/nar/gkad339
 
-[26] Pavanelli, A.C.; Mangone, F.R.R.; Jesus, G.P.; Nagai, M.A. Expression of MIR155HG, LOC283856, KIAA0125, and LOC100190986 as potential prognostic and predictive biomarkers for breast cancer. Braz J Med Biol Res. 2026, 59, e14805. https://doi.org/10.1590/1414-431x2025e14805
+[26] Pavanelli, A.C.; Mangone, F.R.R.; de Jesus, G.P.; Nagai, M.A. Expression of MIR155HG, LOC283856, KIAA0125, and LOC100190986 as potential prognostic and predictive biomarkers for breast cancer. Braz J Med Biol Res. 2026, 59, e14805. https://doi.org/10.1590/1414-431x2025e14805
 
-[27] Yi, D.; Xu, F.; Wang, R.; Jiang, C.; Qin, J.; Lee, Y.; Shi, X.; Sang, J.; Sang, J. Deciphering the map of METTL14-mediated lncRNA m6A modification at the transcriptome-wide level in breast cancer. J Clin Lab Anal. 2022, 36, e24754. https://doi.org/10.1002/jcla.24754
+[27] Yi, D.; Xu, F.; Wang, R.; Jiang, C.; Qin, J.; Lee, Y.; Shi, X.; Sang, J. Deciphering the map of METTL14-mediated lncRNA m6A modification at the transcriptome-wide level in breast cancer. J Clin Lab Anal. 2022, 36, e24754. https://doi.org/10.1002/jcla.24754
 
 [28] Zhang, R.; Li, J.; Badescu, D.; Karaplis, A.C.; Ragoussis, J.; Kremer, R. PTHrP Regulates Fatty Acid Metabolism via Novel lncRNA in Breast Cancer Initiation and Progression Models. Cancers (Basel). 2023, 15, 3763. https://doi.org/10.3390/cancers15153763
 
@@ -30,4 +30,4 @@ Citation numbers follow Table 3 of manuscript v8 (breast and prostate cancer cas
 
 [35] Meng, P.; Wang, G.; Zhang, T. MOTCS: A Cancer Subtype Classification and Key Biomarker Recognition Model Based on Multi-Omics Data Integration of Transformer. Int. J. Mol. Sci. 2026, 27, 4237. https://doi.org/10.3390/ijms27104237
 
-[36] Domínguez Luna, M.P.; Hidalgo Miranda, A.; Cisneros Villanueva, M.; Ruvalcaba Limón, E.; Tenorio Torres, J.A.; Ruiz Villavicencio, C.A. Un análisis de expresión determina al lncRNA MAFA-AS1 como un posible predictor pronóstico para cáncer de mama. In Proceedings of the 50° Congreso Nacional de Genética Humana y 9° Congreso Latinoamericano de Genética Humana, Puerto Vallarta, Mexico, 12–14 November 2025, Abstract OG019. Available online: https://www.amgh.org.mx/pdf/memorias/congreso_2025.pdf (accessed on 4 December 2026).
+[36] Domínguez Luna, M.P.; Hidalgo Miranda, A.; Cisneros Villanueva, M.; Ruvalcaba Limón, E.; Tenorio Torres, J.A.; Ruiz Villavicencio, C.A. Un análisis de expresión determina al lncRNA MAFA-AS1 como un posible predictor pronóstico para cáncer de mama. In Proceedings of the 50° Congreso Nacional de Genética Humana y 9° Congreso Latinoamericano de Genética Humana, Puerto Vallarta, Mexico, 12–14 November 2025, Abstract OG019. Available online: https://amgh.org.mx/amgh_webpage/public/pdf/memorias/congreso_2025.pdf#page=125 (accessed on 4 December 2026).
