@@ -1,6 +1,6 @@
 # Literature cited in the case review
 
-Citation numbers follow Table 4 and its note in manuscript v7. Reference [36] is the conference abstract cited in the note for MAFA-AS1.
+Citation numbers follow Table 3 of manuscript v8 (breast and prostate cancer case studies). Results Section 2.4 also cites reference [36], a conference abstract on MAFA-AS1 in breast cancer.
 
 [22] Verdugo-Sivianes, E.M.; Espinosa-Sánchez, A.; Cases, I.; Rojas, A.M.; Otero-Albiol, D.; Romero, L.; Blanco, J.R.; Carnero, A. MEG8 as an antagonistic pleiotropic mechanism in breast cancer. Cell Death Discov. 2024, 10, 509. https://doi.org/10.1038/s41420-024-02272-0
 
